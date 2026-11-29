@@ -384,7 +384,7 @@ export const slots: Slot[] = [
     date: '2026-12-05',
     time: '10:30',
     event: 'DevFest Recife (GDG)',
-    logo: '/img/devfest-recife.png',
+    logo: '/img/devfest.png',
     venue: 'Recife, PE',
     address:
       'NERD Porto Digital — R. Dona Maria César, 70 - Bairro do Recife, Recife - PE, 50030-140',
@@ -396,7 +396,7 @@ export const slots: Slot[] = [
     date: '2026-12-05',
     time: '14:20',
     event: 'DevFest Recife (GDG)',
-    logo: '/img/devfest-recife.png',
+    logo: '/img/devfest.png',
     venue: 'Recife, PE',
     address:
       'NERD Porto Digital — R. Dona Maria César, 70 - Bairro do Recife, Recife - PE, 50030-140',
@@ -408,7 +408,7 @@ export const slots: Slot[] = [
     date: '2026-12-05',
     time: '15:40',
     event: 'DevFest Recife (GDG)',
-    logo: '/img/devfest-recife.png',
+    logo: '/img/devfest.png',
     venue: 'Recife, PE',
     address:
       'NERD Porto Digital — R. Dona Maria César, 70 - Bairro do Recife, Recife - PE, 50030-140',
